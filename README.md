@@ -1,5 +1,10 @@
 # Stock Market Growth Prediction
 
+## Open in Google Colab
+
+You can open and run this notebook directly in Google Colab.
+https://colab.research.google.com/drive/1Gxfo6mh0y-1Bkb7xptdgMB6sjoqBauFF#scrollTo=yfR-vOBJ7bMt
+
 ## Project Overview
 
 This project explores the application of machine learning techniques to predict stock market growth using historical stock prices, company financial indicators, and macroeconomic data.
